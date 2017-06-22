@@ -59,3 +59,6 @@ graph TB
          end
          c1-->a2
 \`\`\`
+```
+
+NOTE: in the examples, the backslash in \`\`\` should be removed
