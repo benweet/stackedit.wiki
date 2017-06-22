@@ -24,5 +24,5 @@ Accessible through <kbd>Settings</kbd> &raquo; <kbd>Extensions</kbd> &raquo; <kb
  - **[[Add image size control|UserCustom.adjustImageSize]]**  
  Makes the image size adjustable, using a `=WidthxHeight` syntax.
 
- - **[[Add support for Mermaid diagrams/charts|UserCustom.Mermaid]]**
+ - **[[Add support for Mermaid diagrams and charts|UserCustom.Mermaid]]**
  Implements [Mermaid](http://knsv.github.io/mermaid/) in the preview panel.
