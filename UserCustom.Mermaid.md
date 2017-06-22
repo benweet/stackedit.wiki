@@ -36,18 +36,18 @@ userCustom.onPreviewFinished = function() {
 ### Example mermaid snippets:
 
 ```
-\`\`\`mermaid
-graph LR
-stepA-->stepB
-stepB-->stepC
-stepA-->stepC
-\`\`\`
+    ```mermaid
+    graph LR
+    stepA-->stepB
+    stepB-->stepC
+    stepA-->stepC
+    ```
 ```
 
 and
 ```
-\`\`\`mermaid
-graph TB
+    ```mermaid
+    graph TB
          subgraph one
          a1-->a2
          end
@@ -58,7 +58,5 @@ graph TB
          c1-->c2
          end
          c1-->a2
-\`\`\`
+    ```
 ```
-
-NOTE: in the examples, the backslash in \`\`\` should be removed
