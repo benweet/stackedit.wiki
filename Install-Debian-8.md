@@ -41,7 +41,7 @@ sudo npm install --global bower
 ```bash
 cd /opt
 sudo git clone https://github.com/benweet/stackedit.git stackedit
-cd stackedi
+cd stackedit
 sudo npm install
 sudo bower install --allow-root
 ```
