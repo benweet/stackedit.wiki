@@ -1,4 +1,5 @@
 <img src="https://stackedit.io/res-min/img/logo.svg" />
+
 # Welcome to the StackEdit wiki!
 
 ## [[Templates|Templates]]
