@@ -1,5 +1,5 @@
-#[[UserCustom extensions|UserCustom extensions]]
-###Using Fontello icons to display custom checkboxes
+# [[UserCustom extensions|UserCustom extensions]]
+### Using Fontello icons to display custom checkboxes
 
 Using [fontello icons](http://benweet.github.io/stackedit/res/libs/fontello/demo.html) and translating `[ ]` and `[*]` to icons, it shows like this:
 
