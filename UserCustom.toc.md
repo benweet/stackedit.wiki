@@ -1,5 +1,5 @@
-#[[UserCustom extensions|UserCustom extensions]]
-###Create a fixed TOC navigator
+# [[UserCustom extensions|UserCustom extensions]]
+### Create a fixed TOC navigator
 Clone the TOC box and fix it on the top right of the window. The clone is hidden by default, just mouseover that it appears. Sub-items are togglable: [**check GIF**](https://cloud.githubusercontent.com/assets/1542052/4550767/cd6529e2-4e69-11e4-9d59-120e7812a214.gif).
 
 <sup>Inspired by [Feature Request: Option to show the TOC in it's own fixed pane to allow for fast document navigation... · Issue #566](https://github.com/benweet/stackedit/issues/566) and #565.</sup>
