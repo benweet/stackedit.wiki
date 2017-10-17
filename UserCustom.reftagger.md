@@ -1,5 +1,6 @@
-#[[UserCustom extensions|UserCustom extensions]]
-###Auto-link Bible references
+# [[UserCustom extensions|UserCustom extensions]]
+
+### Auto-link Bible references
 
 Implements [RefTagger](http://reftagger.com/) in the preview panel. Each Bible reference will be linked to that particular Bible passage offsite. You can also mouse over each link for a preview:
 
