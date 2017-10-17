@@ -1,5 +1,5 @@
-#[[UserCustom extensions|UserCustom extensions]]
-###Mermaid diagrams/flowcharts
+# [[UserCustom extensions|UserCustom extensions]]
+### Mermaid diagrams/flowcharts
 
 Implements [Mermaid](http://knsv.github.io/mermaid/) in the preview panel.
 
