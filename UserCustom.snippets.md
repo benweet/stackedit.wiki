@@ -1,5 +1,5 @@
-#[[UserCustom extensions|UserCustom extensions]]
-###Insert snippets and wrap words with custom text
+# [[UserCustom extensions|UserCustom extensions]]
+### Insert snippets and wrap words with custom text
 Adds a dropdown where we can add snippets or wrapping blocks to be inserted in the editor.
 
 <kbd>  
